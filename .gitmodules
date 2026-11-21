@@ -16,3 +16,6 @@
 [submodule "alacritty-config"]
 	path = alacritty-config
 	url = git@github.com:thebaconfate/alacritty-config.git
+[submodule "claude-config"]
+	path = claude-config
+	url = git@github.com:thebaconfate/claude-config.git

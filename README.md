@@ -56,6 +56,7 @@ Whatever is left to do by hand is listed at the end of the run.
 | `tmux-config` | yes | tmux, TPM and plugins |
 | `nvim-config` | yes | Neovim, plugins, Mason tools |
 | `alacritty-config` | yes | Alacritty |
+| `claude-config` | yes | Claude Code settings, linked into `~/.claude` |
 | `ideavim-config` | no | IdeaVim, for JetBrains IDEs |
 | `pwsh-config` | not offered | Windows only; kept for a move back |
 

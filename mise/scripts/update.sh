@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 # Runs every update task in order. Run by `mise run update` (mise/global.toml).
-# sudo is asked for up front and kept fresh in the background, so the package upgrade (the
-# second step, dnf or Homebrew casks) doesn't sit at a password prompt once you've walked away.
-# mise runs tasks in this shell's session, so they share its sudo ticket.
+# On Fedora, sudo is asked for up front and kept fresh in the background, so dnf (the second
+# step) doesn't sit at a password prompt once you've walked away. mise runs tasks in this
+# shell's session, so they share its sudo ticket.
+# Not on macOS: Homebrew runs `sudo --reset-timestamp` before its first sudo use (casks), so a
+# ticket asked for here is thrown away and you'd type your password twice.
 set -euo pipefail
 
-if [[ -t 0 ]] && command -v sudo >/dev/null 2>&1 &&
-    { [[ "$(uname)" == Darwin ]] || command -v dnf >/dev/null 2>&1; }; then
+if [[ -t 0 ]] && [[ "$(uname)" != Darwin ]] && command -v sudo >/dev/null 2>&1 &&
+    command -v dnf >/dev/null 2>&1; then
     echo "==> sudo, for the system packages"
     sudo -v
     # Refreshes the ticket until this script ends (or sudo stops refreshing it)

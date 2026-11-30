@@ -46,7 +46,7 @@ auto = true
 description = "Update everything: the dotfiles, system packages, mise tools and Neovim"
 dir = "{{ get_env(name='DOTFILES_DIR', default=env.HOME ~ '/.dotfiles') }}"
 quiet = true
-# A script, not a list of tasks: it asks for sudo before the first one and keeps it fresh
+# A script, not a list of tasks: on Fedora it asks for sudo before the first one and keeps it fresh
 run = "mise/scripts/update.sh"
 
 [tasks."update:dotfiles"]

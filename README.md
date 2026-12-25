@@ -57,6 +57,7 @@ Whatever is left to do by hand is listed at the end of the run.
 | `nvim-config` | yes | Neovim, plugins, Mason tools |
 | `alacritty-config` | yes | Alacritty |
 | `claude-config` | yes | Claude Code settings, linked into `~/.claude` |
+| `wallpapers` | yes | Wallpapers, nothing to set up; a private repo, so it needs SSH access |
 | `ideavim-config` | no | IdeaVim, for JetBrains IDEs |
 | `pwsh-config` | not offered | Windows only; kept for a move back |
 
@@ -71,6 +72,7 @@ os/fedora.sh        dnf, repos and packages/fedora.txt
 hardware/nvidia.sh  NVIDIA driver (RPM Fusion, Secure Boot signing)
 hardware/surface.sh linux-surface kernel, touch and pen
 *-config/           the configs, as submodules
+wallpapers/         wallpapers, as a private submodule
 ```
 
 The scripts under `os/` and `hardware/` also run on their own, for example

@@ -19,3 +19,6 @@
 [submodule "claude-config"]
 	path = claude-config
 	url = git@github.com:thebaconfate/claude-config.git
+[submodule "wallpapers"]
+	path = wallpapers
+	url = git@github.com:thebaconfate/wallpapers.git
